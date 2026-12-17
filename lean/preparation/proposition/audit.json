@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Removing the order zero convention changes no tail. The first positive count is one.",
+      "clause": "limit",
+      "conclusion": "The real limit in the numerical comparison must be the limit of that sequence.",
+      "definitions": "The actual number of normalized square shapes enters the real root sequence.",
+      "dependencies": "The finite shapes grow across edges. Supermultiplicativity is available from Bui Lemma one.",
+      "hypotheses": "Use distinct integer cells sharing full sides. No convexity or absence of holes is imposed on the unrestricted count.",
+      "nonvacuity": "At every positive order the horizontal bar gives a connected example, so all three class counts are positive.",
+      "quantifiers": "There exists a single real number constrained both by convergence over natural orders and by the stated comparison.",
+      "scope_and_credit": "Theorem two of the cited second version of the convolution paper is a written proof. The other cited paper supplies background on existence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality at 4.5238 satisfies this proposition. Values strictly above it do not.",
+      "clause": "bound",
+      "conclusion": "The bound applies to the growth constant even if that constant equals the endpoint.",
+      "definitions": "The numerator 45238 and denominator 10000 are interpreted in the reals.",
+      "dependencies": "The leftmost bottom cell supplies a permitted marking so the marked counts dominate the fixed counts.",
+      "hypotheses": "Use distinct integer cells sharing full sides. No convexity or absence of holes is imposed on the unrestricted count.",
+      "nonvacuity": "At every positive order the horizontal bar gives a connected example, so all three class counts are positive.",
+      "quantifiers": "There exists a single real number constrained both by convergence over natural orders and by the stated comparison.",
+      "scope_and_credit": "Theorem two of the cited second version of the convolution paper is a written proof. The other cited paper supplies background on existence.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6c59cc6a6f4038ab4440648497a7196ef211876ee52f1a8d082a0b670296e2ba",
+  "repository": "lean4human/L4H-20261217-062448-BBA9-KlarnerConstantConvolutionUpperBoundFourPointFiveTwoThreeEight",
+  "reviewer_operation": "site-review-TeD1VhllEvspsmEr0Rn2GXEni7IBGHy43aq_qkjX0s4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The upper comparison concerns the actual limit of roots of translation counts for all positive orders. Its exact rational threshold is weak and bounds the same rate that appears in the cited theorem.",
+  "source_digest": "fb821c73008a19f1105741a6d4121a5aa64d5fb9418089f5cdea5b849e69d6b4",
+  "target_id": "proposition"
+}
