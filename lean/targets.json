@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-062448-BBA9-KlarnerConstantConvolutionUpperBoundFourPointFiveTwoThreeEight",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "2d5e3a8fc3171c050da72e2464f55cf8075690f7357d3df1b5fb5d6ea8c87069",
+      "source": {
+        "revision": "4cd97e9355194cb5affff67908b93ad0fc3854ce",
+        "path": "README.md",
+        "sha256": "fb821c73008a19f1105741a6d4121a5aa64d5fb9418089f5cdea5b849e69d6b4",
+        "authors": [
+          "Vuong Bui"
+        ],
+        "locator": "Problem 37, Partial and Related Results, convolution upper bound",
+        "prior_credit": "TOPP cites Theorem 2 of Bui. Its proof bounds counts of marked neighborhoods by convolution inequalities."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove that $t(n)^{1/n}$ has a limit $\\lambda$ satisfying $\\lambda\\le4.5238$.",
+          "title": "The convolution upper bound for Klarner’s constant",
+          "value": "The upper bound concerns fixed shapes themselves and also implies the two older bounds in TOPP."
+        },
+        "zh": {
+          "statement": "证明 $t(n)^{1/n}$ 有极限 $\\lambda$，且 $\\lambda\\le4.5238$。",
+          "title": "Klarner 常数的卷积上界",
+          "value": "上界直接适用于固定图形数，并蕴含 TOPP 列出的两个早期上界。"
+        }
+      }
+    }
+  }
 }
