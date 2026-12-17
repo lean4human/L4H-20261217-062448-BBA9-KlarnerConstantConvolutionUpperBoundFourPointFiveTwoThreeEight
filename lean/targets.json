@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "2d5e3a8fc3171c050da72e2464f55cf8075690f7357d3df1b5fb5d6ea8c87069",
-      "source": {
-        "revision": "4cd97e9355194cb5affff67908b93ad0fc3854ce",
-        "path": "README.md",
-        "sha256": "fb821c73008a19f1105741a6d4121a5aa64d5fb9418089f5cdea5b849e69d6b4",
-        "authors": [
-          "Vuong Bui"
-        ],
-        "locator": "Problem 37, Partial and Related Results, convolution upper bound",
-        "prior_credit": "TOPP cites Theorem 2 of Bui. Its proof bounds counts of marked neighborhoods by convolution inequalities."
-      },
       "reading": {
         "en": {
           "statement": "Prove that $t(n)^{1/n}$ has a limit $\\lambda$ satisfying $\\lambda\\le4.5238$.",
@@ -35,7 +23,43 @@
           "title": "Klarner 常数的卷积上界",
           "value": "上界直接适用于固定图形数，并蕴含 TOPP 列出的两个早期上界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "One square contributes one class. The value at index zero has no effect on convergence.",
+        "correspondence": {
+          "conclusion": "Prove that $t(n)^{1/n}$ has a limit $\\lambda$ satisfying $\\lambda\\le4.5238$.",
+          "correspondence": "The exact real quotient is 45238 divided by 10000. A bound on auxiliary counts must be transferred to the actual fixed shapes before taking the limit.",
+          "definitions": "Index n minus one counts extensions of a single square. Each extension adds an unoccupied edge neighbor and subtracts the coordinate minima. A rooted spanning tree generates any finite connected shape in parent-first order. The normalization identifies exactly translates.",
+          "hypotheses": "Let $t(n)$ count edge-connected sets of $n\\ge1$ unit grid squares up to translation. Allow holes. Rotations and reflections give separate classes unless a translation identifies the shapes.",
+          "reviewer": "site-review-TeD1VhllEvspsmEr0Rn2GXEni7IBGHy43aq_qkjX0s4",
+          "scope": "Bui marks a leftmost cell of the bottom row to bound the number of shapes by G. Establishing the neighborhood inequalities for actual shapes is part of the proof. No recurrence is assumed by the target.",
+          "source_statement": "Prove that $t(n)^{1/n}$ has a limit $\\lambda$ satisfying $\\lambda\\le4.5238$."
+        },
+        "dependencies": "Finite sets of integer pairs, real powers and convergence of sequences.",
+        "domains": "Positive integer orders and the real limit of the fixed counts raised to reciprocal order.",
+        "evidence": {
+          "audit_sha256": "5984826952c99301ebc7d8393a386cf0cfe790e601f77ace2ff7c2115db96a2c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6c59cc6a6f4038ab4440648497a7196ef211876ee52f1a8d082a0b670296e2ba"
+        },
+        "nonvacuity": "There is at least one straight strip in each positive order.",
+        "preparer": "site-publication-4cd97e9355194cb5affff67908b93ad0fc3854ce",
+        "reviewer": "site-review-TeD1VhllEvspsmEr0Rn2GXEni7IBGHy43aq_qkjX0s4",
+        "source_sha256": "fb821c73008a19f1105741a6d4121a5aa64d5fb9418089f5cdea5b849e69d6b4",
+        "target_digest": "2d5e3a8fc3171c050da72e2464f55cf8075690f7357d3df1b5fb5d6ea8c87069"
+      },
+      "source": {
+        "authors": [
+          "Vuong Bui"
+        ],
+        "locator": "Problem 37, Partial and Related Results, convolution upper bound",
+        "path": "README.md",
+        "prior_credit": "TOPP cites Theorem 2 of Bui. Its proof bounds counts of marked neighborhoods by convolution inequalities.",
+        "revision": "4cd97e9355194cb5affff67908b93ad0fc3854ce",
+        "sha256": "fb821c73008a19f1105741a6d4121a5aa64d5fb9418089f5cdea5b849e69d6b4"
+      },
+      "state": "ready",
+      "target_digest": "2d5e3a8fc3171c050da72e2464f55cf8075690f7357d3df1b5fb5d6ea8c87069"
     }
   }
 }
